@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__thinking__sequentialthinking",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(pip show:*)",
+      "Bash(timeout:*)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_snapshot",
+      "mcp__memory__create_entities",
+      "mcp__memory__create_relations",
+      "mcp__playwright__browser_wait_for",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(git --version)",
+      "Bash(dir data)",
+      "Bash(setup.bat)",
+      "Bash(cmd /c:*)",
+      "mcp__playwright__browser_close",
+      "mcp__memory__search_nodes",
+      "Bash(dir:*)",
+      "mcp__memory__read_graph",
+      "mcp__memory__delete_entities",
+      "mcp__github__create_repository",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

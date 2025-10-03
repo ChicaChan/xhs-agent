@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "xiaohongshu": {
+      "command": "python",
+      "args": ["-m", "mcp_server.server"],
+      "env": {
+        "XHS_DATA_DIR": "./data",
+        "PYTHONPATH": "."
+      }
+    }
+  }
+}
